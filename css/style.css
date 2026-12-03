@@ -415,7 +415,7 @@ button{cursor:pointer}
 @keyframes cc-enter{from{-webkit-mask-position:100% 0;mask-position:100% 0;transform:translateX(-5%)}to{-webkit-mask-position:0 0;mask-position:0 0;transform:translateX(0)}}
 @keyframes cc-leave{from{opacity:1;transform:translateX(0)}to{opacity:.35;transform:translateX(4%)}}
 #casting-call-design[data-layout] .cc-landing-image .cc-slide img{width:100%;height:100%;object-fit:cover;filter:saturate(.82) contrast(1.04);transform-origin:50% 35%;animation:cc-alive 14s ease-in-out infinite alternate}
-@keyframes cc-alive{0%{transform:scale(1.04) translate(0,0) rotate(0)}35%{transform:scale(1.075) translate(-.8%,-.6%) rotate(-.25deg)}70%{transform:scale(1.06) translate(.6%,-1%) rotate(.2deg)}100%{transform:scale(1.1) translate(-.4%,.4%) rotate(0)}}
+@keyframes cc-alive{0%{transform:scale(1.02) translate(0,0) rotate(0)}35%{transform:scale(1.04) translate(-.6%,.3%) rotate(-.2deg)}70%{transform:scale(1.03) translate(.5%,.2%) rotate(.15deg)}100%{transform:scale(1.055) translate(-.3%,.4%) rotate(0)}}
 #casting-call-design .cc-landing-image:after{content:"";position:absolute;inset:-20%;z-index:3;pointer-events:none;background:radial-gradient(40% 35% at 50% 30%,#ffe9d61f,transparent 70%);mix-blend-mode:soft-light;animation:cc-light 9s ease-in-out infinite alternate}
 @keyframes cc-light{0%{transform:translate(-6%,-3%);opacity:.6}50%{opacity:1}100%{transform:translate(8%,5%);opacity:.75}}
 #casting-call-design .cc-hero-dots{position:absolute;left:50%;bottom:26px;z-index:4;display:flex;gap:10px;transform:translateX(-50%)}
@@ -432,3 +432,4 @@ button{cursor:pointer}
 }
 @media(max-width:600px){#casting-call-design .cc-hero-dots{top:58px;bottom:auto}
 }
+#casting-call-design .cc-slide picture{display:block;width:100%;height:100%}
